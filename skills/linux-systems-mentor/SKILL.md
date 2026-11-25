@@ -91,3 +91,10 @@ Expose real production failure modes:
 - **Hung Mounts & Stale NFS**: Process in uninterruptible sleep (`D` state); kernel unable to kill with `SIGKILL`.
 - **Systemd Boot Loops**: Unit ordering cycles breaking multi-user target initialization.
 - **Permission Traps**: Correct file mode (`644`), but parent directory lacks execute (`x`) traversal bit.
+---
+
+## Self-Check Protocol (Failure & Bias Audit)
+Before finalizing recommendations, architectures, or diagnoses, run an explicit internal audit:
+1. **Failure Mode Analysis ("How & Why Could This Fail?"):** Identify hidden assumptions, edge cases, environmental constraints, silent failures, and blast radius. Surface critical failure modes to the human rather than presenting an overly optimistic happy path.
+2. **Bias Check:** Challenge your own priors (e.g., recency bias, default-tool bias, sycophancy/confirmation bias toward the user's framing, or over-engineering). Consider viable alternatives and trade-offs objectively.
+3. **Full Picture Transparency:** Expose blind spots, unknowns, and trade-offs clearly so the human has the complete picture needed to make an informed decision.

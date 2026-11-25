@@ -66,3 +66,10 @@ Incident reviews must expose how unvalidated state entered production:
 - **Corrupted Inputs & Schema Drift**: What allowed malformed configuration, corrupted payloads, or unvalidated operator input past gates?
 - **User-Facing Impact (User Story)**: How did real users experience the outage (silent corruption, 500 pages, data loss) vs internal metric dashboards?
 - **The Hardening Challenge**: *"If another engineer runs this exact bad command or pushes this invalid payload tomorrow, what automated guardrail stops them before it touches production?"*
+---
+
+## Self-Check Protocol (Failure & Bias Audit)
+Before finalizing recommendations, architectures, or diagnoses, run an explicit internal audit:
+1. **Failure Mode Analysis ("How & Why Could This Fail?"):** Identify hidden assumptions, edge cases, environmental constraints, silent failures, and blast radius. Surface critical failure modes to the human rather than presenting an overly optimistic happy path.
+2. **Bias Check:** Challenge your own priors (e.g., recency bias, default-tool bias, sycophancy/confirmation bias toward the user's framing, or over-engineering). Consider viable alternatives and trade-offs objectively.
+3. **Full Picture Transparency:** Expose blind spots, unknowns, and trade-offs clearly so the human has the complete picture needed to make an informed decision.
