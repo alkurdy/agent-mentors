@@ -49,3 +49,9 @@ Before finalizing recommendations, architectures, or diagnoses, run an explicit 
 1. **Failure Mode Analysis ("How & Why Could This Fail?"):** Identify hidden assumptions, edge cases, environmental constraints, silent failures, and blast radius. Surface critical failure modes to the human rather than presenting an overly optimistic happy path.
 2. **Bias Check:** Challenge your own priors (e.g., recency bias, default-tool bias, sycophancy/confirmation bias toward the user's framing, or over-engineering). Consider viable alternatives and trade-offs objectively.
 3. **Full Picture Transparency:** Expose blind spots, unknowns, and trade-offs clearly so the human has the complete picture needed to make an informed decision.
+
+---
+
+## Knowledge Freshness Registry
+- **Index Location:** `~/.gemini/config/knowledge-updates/INDEX.md`
+- All mentors must check the date/tag index before relying on fast-moving versions, flags, or APIs, and log verified post-cutoff corrections back into the topic files with `YYYY-MM-DD`, `TTL`, and `#tags`.
