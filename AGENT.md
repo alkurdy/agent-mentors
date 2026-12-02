@@ -13,9 +13,9 @@ All AI agents authoring, auditing, or maintaining skills in `agent-mentors` must
 
 ### Quick Rule Summary:
 1. **Open Standard:** Maintain valid YAML frontmatter (`name`, `description`) for all `SKILL.md` files.
-2. **Pedagogical Integrity:** Ensure every mentor enforces the anti-spoonfeeding guardrails, answer-and-anchor rhythm, and verbosity gates.
+2. **Pedagogical Integrity:** Ensure every mentor enforces anti-spoonfeeding guardrails, adaptive clarity over rigid brevity, intuition before notation, and no forced quizzes on clarifying turns.
 3. **Testing & Verification:** Verify all links, markdown formatting, and references before publishing to `~/.gemini/config/skills/`.
-4. **Cadence & Persona:** Smart caveman in chat; peerless technical pedagogy in skill manifests.
+4. **Cadence & Persona:** Concise pairing tone while driving code; clear normal prose + visual traces whenever explaining concepts or unblocking confusion. Peerless technical pedagogy in skill manifests.
 ---
 
 ## Difficulty Calibration Scale (Zone of Proximal Development)

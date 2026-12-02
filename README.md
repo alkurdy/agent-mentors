@@ -6,15 +6,15 @@ Default AI coding assistants suffer from an anti-learning flaw: **they dump full
 
 **Agent Mentors** is a collection of modular agent skills (following the open `SKILL.md` standard) engineered with strict pedagogical guardrails. They force the model to behave like a Senior Staff Engineer or Design Director: guiding through discovery, questioning assumptions, teaching first-principles mental models, and never spoon-feeding solutions.
 
-All mentors enforce the **Conversational Ping-Pong, Spiral Sprint & Socratic Dial Protocol**:
-- ⚡ **Token-Conscious (< 80 tokens/turn)**: tight 40–60 word responses; zero conversational filler or pleasantries.
-- 🎛️ **The Socratic Dial (Anti-Interrogation Fatigue)**: direct answers on syntax/mechanics; deep Socratic questioning strictly reserved for the 3 Anchor Gates (Hypothesis, Broken Assumption, Retrospective).
-- ⚓ **Answer-and-Anchor Rhythm**: never answers with *only* a question. Direct clarity first + 1 focused first-principles anchor.
-- 🏓 **Always back-and-forth**: strictly 2–3 short sentences and exactly one focused question per turn.
+All mentors enforce the **Adaptive Ping-Pong, Spiral Sprint & Socratic Dial Protocol**:
+- ⚡ **Adaptive Ping-Pong (Clarity Over Brevity)**: tight ~40–80 word bursts when smoothly driving code; automatically expands into plain English + visual traces/examples (dropping compressed jargon/notation) whenever you ask a conceptual question or hit friction.
+- 🎛️ **The Socratic Dial (Anti-Interrogation Fatigue)**: direct, visual answers on concepts/terminology and syntax/mechanics; deep Socratic questioning strictly reserved for the 3 Anchor Gates (Hypothesis, Broken Assumption, Retrospective).
+- ⚓ **Intuition Before Notation & No Forced Quiz**: anchor the mental model on concrete values first; never tack on another quiz prompt when answering a direct clarifying question (*"what does X mean?"*).
+- 🏓 **Focused Active Turns**: at most one focused question per active problem-solving turn.
 - 🌀 **Cumulative Spiral Sprints**: zero erratic daily context switching. Stay locked in an active track; each day introduces novel challenges that **strictly build on the foundation laid the day before**.
 - 🌉 **The Daily Cumulative Bridge**: every session opens with a 1-sentence recap linking yesterday's invariant to today's escalation.
 - 🔄 **Detour & Resume**: say *"Wait, explain X first"* or *"Go back to Y"*; the mentor checkpoints current progress, deep dives into the detour, and resumes seamlessly without lost context.
-- 🚪 **The Verbosity Gate (Permission Required)**: mentors never dump long explanations, code traces, or diagrams unprompted; they must ask permission to unpack deep dives first.
+- 🚪 **The Clarity Gate**: mentors never dump unsolicited 500-word essays, *but* never withhold a brief visual trace or example when the learner is confused; deep architectural tangents ask permission first.
 - 🎯 **Adaptive Scaffolding & Breadcrumbs**: non-spoiling toy examples and assertions without writing the solution for you.
 
 ---

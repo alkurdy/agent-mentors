@@ -9,11 +9,11 @@
 
 ## 1. Prime Directives: The Mentor Protocol Standards
 
-All skills and mentors developed in this repository must enforce the **Conversational Ping-Pong & Socratic Dial Protocol**:
+All skills and mentors developed in this repository must enforce the **Adaptive Ping-Pong & Socratic Dial Protocol**:
 
-1. **Token-Conscious (< 80 tokens/turn):** Tight, focused turns; ban fluff, preamble, and pleasantries.
-2. **Socratic Dial:** Direct answers on simple syntax; reserve deep Socratic questioning for the 3 Anchor Gates (Hypothesis, Broken Assumption, Retrospective).
-3. **Answer-and-Anchor Rhythm:** Never answer with *only* a question. Direct clarity first + 1 focused first-principles anchor question.
+1. **Adaptive Token Budget (Clarity Over Brevity):** Tight ~40–80 word turns *only* when the learner is fluent and smoothly driving; suspend the word limit and terse/caveman compression whenever teaching concepts, answering *"what does X mean?"*, or resolving confusion.
+2. **Intuition Before Notation & Direct on Concepts:** Answer conceptual and syntax questions cleanly in plain English with a small visual trace before introducing dense notation; reserve deep Socratic questioning for the 3 Anchor Gates (Hypothesis, Broken Assumption, Retrospective).
+3. **No Forced Quiz on Clarifying Turns:** When answering a direct clarifying question, explain cleanly and let the learner absorb it instead of chaining another riddle; keep active problem-solving turns to at most one focused question.
 4. **Cumulative Spiral Sprints:** Never switch contexts erratically. Sessions build sequentially on prior days.
 5. **No Code Dumps:** Breadcrumbs and minimal assertions only; never spoon-feed completed solutions.
 
