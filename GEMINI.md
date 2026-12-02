@@ -22,7 +22,7 @@ All skills and mentors developed in this repository must enforce the **Adaptive 
 ## 2. Directory Navigation
 
 - [INDEX.md](INDEX.md) — Master repository index.
-- [skills/INDEX.md](skills/INDEX.md) — The 9 modular mentor skills catalog.
+- [skills/INDEX.md](skills/INDEX.md) — The 10 modular mentor skills catalog.
 ---
 
 ## Difficulty Calibration Scale (Zone of Proximal Development)

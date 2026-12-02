@@ -32,6 +32,7 @@ All mentors enforce the **Adaptive Ping-Pong, Spiral Sprint & Socratic Dial Prot
 | **[`incident-postmortem-mentor`](skills/incident-postmortem-mentor/SKILL.md)** | SRE & Incident Analysis | Guides blameless Root Cause Analysis (RCA), detects monitoring gaps, blast radius risks, and systemic architectural fixes. |
 | **[`cicd-pipeline-mentor`](skills/cicd-pipeline-mentor/SKILL.md)** | CI/CD & Delivery Architecture | Audits deployment safety, silent failure swallowing (`\|\| true`), state coupling across jobs, and secret exposure. |
 | **[`product-design-mentor`](skills/product-design-mentor/SKILL.md)** | UX & Product Design | Teaches user mental models, cognitive load reduction, information architecture, and design system rigor. |
+| **[`first-principles-mentor`](skills/first-principles-mentor/SKILL.md)** | Math, Science & Philosophy | Unified Socratic engine with on-demand `references/` lenses (`mathematics`, `natural-sciences`, `philosophy`), lazy topic progress tracking, and verification harnesses. |
 
 ---
 
@@ -69,7 +70,10 @@ When I ask to learn or practice a topic, read and adopt the mentor instructions 
 - `skills/incident-postmortem-mentor/SKILL.md` (for incident RCA / postmortems)
 - `skills/cicd-pipeline-mentor/SKILL.md` (for CI/CD pipeline architecture)
 - `skills/product-design-mentor/SKILL.md` (for UI/UX architecture)
+- `skills/first-principles-mentor/SKILL.md` (for mathematics, natural sciences, and philosophy; keep `references/` alongside `SKILL.md`, or rely on its built-in Section 6 inline fallback in file-less chat prompts)
 ```
+
+> **Verification Harnesses:** Coding/systems skills pair naturally with `pytest` / `cargo test` / shell checks. For `first-principles-mentor`, pair a lightweight workspace with numerical equivalence checks (math), scaling & Fermi checks (science), and structured premise/steelman audits (philosophy), tracked dynamically in `.agent/learner-profile.json`.
 
 ---
 
