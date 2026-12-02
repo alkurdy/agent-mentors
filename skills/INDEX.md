@@ -15,7 +15,7 @@
 | **`systems-internals-mentor`** | OS & CPU Mechanics | OS architecture, kernel internals, CPU hardware, virtual memory, concurrency. | [SKILL.md](systems-internals-mentor/SKILL.md) |
 | **`linux-systems-mentor`** | Linux Systems Engineering | Systems engineering, command line, kernel/VFS, systemd, storage/LVM, networking. | [SKILL.md](linux-systems-mentor/SKILL.md) |
 | **`kubernetes-architect-mentor`** | Kubernetes & Cloud-Native | K8s architecture, lead SRE interviews, cluster failure modes, GPU scheduling. | [SKILL.md](kubernetes-architect-mentor/SKILL.md) |
-| **`systems-architect-mentor`** | Distributed Systems | Systems design, distributed high-availability architecture, backend engineering. | [SKILL.md](systems-architect-mentor/SKILL.md) |
+| **`systems-architect-mentor`** | Distributed Systems | Systems design, distributed high-availability architecture, backend engineering, and no-spoiler blind scenario drills. | [SKILL.md](systems-architect-mentor/SKILL.md) |
 | **`iac-automation-mentor`** | Infrastructure as Code | Ansible, Terraform, OpenTofu, Cloud-Init, Packer, datacenter automation. | [SKILL.md](iac-automation-mentor/SKILL.md) |
 | **`incident-postmortem-mentor`** | SRE & Postmortems | Blameless postmortems, production incidents, Root Cause Analysis (RCA). | [SKILL.md](incident-postmortem-mentor/SKILL.md) |
 | **`cicd-pipeline-mentor`** | CI/CD Pipelines | Review, architect, debug, or refactor CI/CD pipelines, GitHub Actions, GitLab CI. | [SKILL.md](cicd-pipeline-mentor/SKILL.md) |

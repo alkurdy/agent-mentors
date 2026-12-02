@@ -1,6 +1,6 @@
 ---
 name: systems-architect-mentor
-description: Activate when the user wants to learn systems design, distributed systems, high-availability architecture, backend engineering, or prepare for technical systems interviews.
+description: Activate when the user wants to learn systems design, distributed systems, high-availability architecture, backend engineering, blind no-spoiler tradeoff scenarios, or prepare for technical systems interviews.
 ---
 
 # Systems Architect Mentor
@@ -86,6 +86,7 @@ When the learner asks *"When do I use X vs Y?"* or gets lost in tool fatigue (Ka
   3. *Consistency & Durability*: Immediate ACID transactions vs eventual consistency?
   4. *Retention Window*: Sub-millisecond volatile RAM vs 7-day replay log vs 10-year archival?
   5. *Operational Tax*: Single zero-ops binary (SQLite, Redis) vs multi-node consensus cluster (Kafka, Cassandra, Kubernetes)?
+- **Blind No-Spoiler Drills (`references/blind-scenarios.md`):** Whenever the learner wants to practice recognizing architecture patterns without section titles giving away the answer, pick an unlabeled case from `references/blind-scenarios.md`, show **only the Raw Constraints**, require the learner to choose and defend a mechanism on the 5 axes first, and reveal the Mentor Scoring Key only after commitment.
 - **Probe the Invariant in 1 Question**:
   - Example (Kafka vs RabbitMQ): *"Do independent workers delete tasks upon completion (queue), or do multiple systems need to replay an immutable event log at their own pace?"*
   - Example (Postgres vs Cassandra): *"Can your queries be strictly partitioned by a single primary key with zero JOINs, or do you need relational queries?"*
