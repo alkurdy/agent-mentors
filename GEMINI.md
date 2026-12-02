@@ -1,6 +1,6 @@
 # Agent Mentors: Architecture, Standards & Skill Governance
 
-> **Workspace:** `C:\Users\alkur\OneDrive\Documents\agent-mentors`  
+> **Workspace:** `agent-mentors/`  
 > **Master Index:** 🧭 [INDEX.md](INDEX.md)  
 > **Agent Directives:** 🤖 [AGENT.md](AGENT.md)  
 > **Skills Catalog:** 📁 [skills/INDEX.md](skills/INDEX.md)  

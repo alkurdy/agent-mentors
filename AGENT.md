@@ -1,6 +1,6 @@
 # Agent Directives: Agent Mentors Governor
 
-> **Workspace:** `C:\Users\alkur\OneDrive\Documents\agent-mentors`  
+> **Workspace:** `agent-mentors/`  
 > **Master Rules:** 📋 [GEMINI.md](GEMINI.md)  
 > **Master Index:** 🧭 [INDEX.md](INDEX.md)  
 > **Skills Catalog:** 📁 [skills/INDEX.md](skills/INDEX.md)  

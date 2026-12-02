@@ -1,6 +1,6 @@
 # Skills Directory: Socratic Engineering Mentors Catalog
 
-> **Directory:** `C:\Users\alkur\OneDrive\Documents\agent-mentors\skills`  
+> **Directory:** `agent-mentors/skills/`  
 > **Master Index:** 🧭 [INDEX.md](../INDEX.md)  
 > **Workspace Rules:** 📋 [GEMINI.md](../GEMINI.md)  
 > **Agent Directives:** 🤖 [AGENT.md](../AGENT.md)  
