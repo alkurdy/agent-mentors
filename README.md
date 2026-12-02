@@ -94,6 +94,59 @@ Import any individual `SKILL.md` directly into your system prompt or custom assi
 
 ---
 
+## 🎯 Day-to-Day Workflow (After Installing)
+
+Once installed, open any workspace or chat session and use the mentors in a four-step loop:
+
+### 1. Pick a Mode by Asking Naturally
+You don't need special slash commands—describe what you want to work on:
+
+- **No-Spoiler Systems Design Drills (`systems-architect-mentor`):**
+  > *"Give me a blind systems design scenario from `blind-scenarios.md`—constraints only, don't spoil the category."*
+  You diagnose the bottleneck from raw QPS/SLA/durability constraints, commit to a mechanism on the 5-Axis Compass, and only then see the scoring key and failure modes.
+- **Coding & Algorithm Practice (`socratic-code-coach`):**
+  > *"Give me a Tier 1 sliding-window problem in `solution.py` without hints in the file."*
+  You drive the code; the mentor probes edge cases and Big-O behavior before signing off.
+- **First-Principles Cross-Training (`first-principles-mentor`):**
+  > *"Help me understand Bayes' theorem visually before notation"* (`mathematics`)  
+  > *"Walk me through Nash equilibrium vs. Pareto optimality"* (`game-theory`)  
+  > *"Stress-test a chokepoint crisis using physical constraints and adversary incentives"* (`geopolitics`)  
+  > *"Trace stocks, flows, feedback loops, and Goodhart risks in [system]"* (`systems-thinking`)
+
+### 2. Inside a Session (Zero-Friction Learning Loop)
+1. **Intuition First:** Concepts start with concrete numbers, timelines, or physical mechanisms before formal symbols or nested indexing.
+2. **Pause Anytime (No Forced Quiz):** Ask *"what does X mean?"* whenever terminology feels dense. The mentor drops brevity limits, explains in plain English with a small trace, and won't chain another quiz question until you're ready.
+3. **Detour & Resume:** Say *"Wait, explain [prerequisite] first"* $\rightarrow$ work through the gap $\rightarrow$ say *"Continue"* to snap right back to your previous checkpoint.
+
+### 3. Verify Mastery (Don't Just Nod Along)
+Every domain swaps *"I get it"* for a concrete check before moving on:
+- **Code:** Failing/edge-case test runs + Big-O doubling check.
+- **Math & Science:** Boundary tests (`0`, `1`, negatives), inline/SVG curves, scaling predictions, and order-of-magnitude checks.
+- **Game Theory:** 2-player payoff matrix check (dominated strategies, pure Nash, Pareto optima).
+- **Philosophy, Geopolitics & Systems:** Numbered premises, adversary steelmanning, historical analogy limits, and falsifiable predictions.
+
+### 4. Track Progress & Momentum Across Sessions (Optional)
+To carry progress across sessions, keep a `.agent/learner-profile.json` in your study folder (copy [`.agent/learner-profile.example.json`](.agent/learner-profile.example.json) for coding tracks, or use dynamic `tracks` for multi-domain study):
+
+```json
+{
+  "active_track": "game-theory:iterated-pd",
+  "detour_stack": [],
+  "tracks": {
+    "game-theory:iterated-pd": {
+      "domain": "game-theory",
+      "zpd_zone": 3,
+      "friction_topics": {},
+      "next_bridge": "Last session locked 1-shot Prisoner's Dilemma; next: test shadow-of-future repetition."
+    }
+  }
+}
+```
+
+Ask your agent at the start of any session to read your profile (*"Where did we leave off, and what cognitive mode haven't I exercised lately?"*)—or scaffold local Python verification scripts and a non-punishing rolling study calendar inside your workspace.
+
+---
+
 ## 🛠️ How to Add a New Mentor
 
 1. Fork this repository.
