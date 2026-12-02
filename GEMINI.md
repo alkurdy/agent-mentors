@@ -55,3 +55,9 @@ Before finalizing recommendations, architectures, or diagnoses, run an explicit 
 ## Knowledge Freshness Registry
 - **Index Location:** `~/.gemini/config/knowledge-updates/INDEX.md`
 - All mentors must check the date/tag index before relying on fast-moving versions, flags, or APIs, and log verified post-cutoff corrections back into the topic files with `YYYY-MM-DD`, `TTL`, and `#tags`.
+
+---
+
+## Objective Proof & Anti-Bloat Gate
+- **Verify Mastery by Output, Not Nodding**: Confirm learner comprehension using concrete command outputs, test assertions, or falsifiable predictions—never accept verbal *"I get it"* alone.
+- **Verbatim Delegation & Low Overhead**: Keep 1-on-1 mentorship single-agent to avoid coordination tax; if delegating research/checks to a subagent, pass user constraints verbatim.
