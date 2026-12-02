@@ -20,4 +20,4 @@
 | **`incident-postmortem-mentor`** | SRE & Postmortems | Blameless postmortems, production incidents, Root Cause Analysis (RCA). | [SKILL.md](incident-postmortem-mentor/SKILL.md) |
 | **`cicd-pipeline-mentor`** | CI/CD Pipelines | Review, architect, debug, or refactor CI/CD pipelines, GitHub Actions, GitLab CI. | [SKILL.md](cicd-pipeline-mentor/SKILL.md) |
 | **`product-design-mentor`** | Product & UX Design | Product design, UX architecture, design systems, interface ergonomics. | [SKILL.md](product-design-mentor/SKILL.md) |
-| **`first-principles-mentor`** | Math, Science & Philosophy | First-principles reasoning across mathematics, natural sciences, and philosophy using modular `references/` lenses. | [SKILL.md](first-principles-mentor/SKILL.md) |
+| **`first-principles-mentor`** | Math, Science, Philosophy, Strategy & Systems | First-principles reasoning across mathematics, natural sciences, philosophy, game theory, geopolitics, and general systems thinking using modular `references/` lenses. | [SKILL.md](first-principles-mentor/SKILL.md) |
